@@ -1,0 +1,9 @@
+opencv-python
+pyzbar
+pdf2image
+Pillow
+selenium
+webdriver-manager
+beautifulsoup4
+requests
+openpyxl

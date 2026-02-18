@@ -1,0 +1,22 @@
+{
+  "url": "http://contribuyente.seniat.gob.ve/rifconsultacertificado/generarCertificadoRif.do?certRif=202306S0000060883209&firmaAutorizadaCert=1306790052-OXT",
+  "page_title": "SENIAT - Servicio Nacional Integrado de Administración Aduanera y Tributaria",
+  "url_params": {
+    "certRif": "202306S0000060883209",
+    "firmaAutorizadaCert": "1306790052-OXT"
+  },
+  "data": {
+    "rif": "V306790052",
+    "nombre": "ORTEGA ROJAS JHEREMY JOSÉ",
+    "domicilio_fiscal": "CTRA VIEJA CARACAS - LOS TEQUES CASA NRO S/N BARRIO GUANABANO 2 CARACAS DISTRITO CAPITAL",
+    "zona_postal": "1000",
+    "fecha_inscripcion": "18/04/2023",
+    "fecha_ultima_actualizacion": "18/04/2023",
+    "fecha_vencimiento": "18/04/2026",
+    "firma_autorizada": "1306790052-OXT",
+    "gerencia_regional": "GERENCIA REGIONAL DE TRIBUTOS INTERNOS LIBERTADOR / SEDE REGIONAL DE TRIBUTOS INTERNOS LIBERTADOR",
+    "condicion_especial": "La condición de este contribuyente requiere la retención del 100% del impuesto causado, salvo que esté exento, no sujeto o demuestre ante el Agente de Retención del IVA que es un contribuyente exonerado.",
+    "firmas_personales": "No posee"
+  },
+  "elapsed_seconds": 8.18
+}
